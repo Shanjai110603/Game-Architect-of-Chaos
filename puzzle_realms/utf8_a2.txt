@@ -1,0 +1,13 @@
+﻿Analyzing puzzle_realms...                                      
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\combat\combat_grid_component.dart:55:32 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\combat\combat_manager.dart:84:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\combat\combat_manager.dart:86:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\combat\combat_manager.dart:88:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\combat\combat_manager.dart:90:13 - curly_braces_in_flow_control_structures
+   info - The import of 'package:flame/components.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flame/game.dart' - lib\game\puzzle_realms_game.dart:2:8 - unnecessary_import
+warning - This default clause is covered by the previous cases - lib\map\map_component.dart:58:7 - unreachable_switch_default
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\puzzles\bubble_component.dart:42:36 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\puzzles\bubble_engine.dart:83:7 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\puzzles\sudoku_component.dart:51:60 - deprecated_member_use
+
